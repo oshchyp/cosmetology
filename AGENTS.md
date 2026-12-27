@@ -1,15 +1,20 @@
-# Правила работы с проектом
+# Working in this repository
 
-## Перед изменениями
+## Before making changes
 
-- Начни с [оглавления документации](docs/README.md) и [словаря](docs/glossary.md). Прочитай разделы, относящиеся к задаче.
-- Используй согласованные термины в коде, тестах и документации.
-- Не вводи новые бизнес-правила без согласования. Если код и документация расходятся, укажи конкретное расхождение и его последствия. Если ожидаемое поведение неясно, уточни его до изменения спорной логики.
+- Start with the [documentation index](docs/README.md). Read the sections relevant to the task, including the [glossary](docs/business/glossary.md) for domain terms.
+- Read [project-specific guidance](docs/development/project.md) alongside the applicable engineering guidelines. Explicit project exceptions take precedence within their stated scope.
+- Inspect existing code and tests before changing behavior. Use the agreed vocabulary consistently across documentation, code and tests.
+- Do not introduce new business rules without approval. If the code and documentation disagree, describe the discrepancy and its impact. Clarify ambiguous behavior before changing it.
 
-## Что и когда документировать
+## Keeping documentation useful
 
-- В `docs/` описывай на русском языке смысл понятий, связи, ограничения, примеры поведения и причины принятых решений. Отделяй правила от примеров наполнения магазина.
-- При согласованном изменении бизнес-логики обнови соответствующий раздел в той же задаче. Новые термины добавь в словарь, новые документы — в оглавление.
-- Детали реализации оставляй в коде и тестах. Не дублируй перечни полей, схемы БД, сигнатуры, DTO, SQL и контракты API.
-- При техническом рефакторинге без изменения поведения концептуальную документацию менять не нужно.
-- Перед завершением проверь согласованность правил, примеров и относительных ссылок. При изменении кода проверь затронутое поведение тестами.
+- Record approved domain behavior, constraints, examples and rationale in `docs/business/`. Distinguish rules from examples and initial configuration.
+- Keep shared guidance in `docs/development/` independent of the project, language and framework. Put local engineering decisions and exceptions in `docs/development/project.md`.
+- Update affected documents in the same change. Add new terms to the glossary and link new documents from the index. Follow the language and style of each document.
+- Leave implementation details in code and tests. Avoid duplicating field lists, database schemas, signatures, DTOs, queries and API contracts. Refactoring that preserves behavior does not require rewriting business documentation.
+
+## Verification
+
+- Check affected behavior with appropriate tests. Report what was verified and any remaining gaps.
+- When editing documentation, check examples against the rules and verify relative links.
