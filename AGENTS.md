@@ -21,6 +21,8 @@ Agents may propose changes to rules, but only the developer can authorize them.
 
 - Keep business documentation and engineering guidelines independent. Keep references between the two here.
 - Write business documentation in Ukrainian in `docs/`. Record approved behavior, constraints, examples and rationale. Distinguish rules from examples and initial configuration.
+- For each domain, discuss the business rules, how administrators manage it and how customers interact with it. These topics can be agreed on separately.
+- Keep interface-independent rules in top-level documents under `docs/`, administrator workflows in `docs/admin/` and customer workflows in `docs/storefront/`. Define each rule once and link to it from related scenarios.
 - Write this file and `guidelines/` in English. Keep shared guidance independent of the project, programming language and framework. Put local engineering decisions and exceptions in [project guidelines](guidelines/project.md).
 - Include approved documentation updates in the same change. Add new domain terms to the glossary and link new business documents from the index. Follow each document's style.
 - Leave implementation details in code and tests. Avoid duplicating field lists, database schemas, signatures, DTOs, queries and API contracts. Refactoring that preserves behavior does not require rewriting business documentation.
